@@ -2,7 +2,7 @@
 
 ## Authors
 
-- **Raban Heller**. Author, maintainer.
+- **R. Heller**. Author, maintainer, copyright holder.
   
 
 ## Citation
@@ -15,7 +15,7 @@ R package version 0.2.0, <https://github.com/r-heller/skatR>.
 
     @Manual{,
       title = {skatR: Analysis and Simulation of the Card Game Skat},
-      author = {Raban Heller},
+      author = {R. Heller},
       year = {2026},
       note = {R package version 0.2.0},
       url = {https://github.com/r-heller/skatR},
